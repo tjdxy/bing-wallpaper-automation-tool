@@ -1,0 +1,8 @@
+# 运行时产物，不入库
+images/
+bwat.log*
+state.json
+config.json
+*.part
+*.tmp
+__pycache__/
